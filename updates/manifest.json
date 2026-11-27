@@ -3,9 +3,9 @@
   "channels": {
     "internal": {
       "android": {
-        "version": "0.2.47",
-        "build": 82,
-        "notes": "版本更新至0.2.47",
+        "version": "1.0.4",
+        "build": 91,
+        "notes": "1.0.4 修正無盡模式暫存可能造成的閃退。",
         "available": true
       }
     },
