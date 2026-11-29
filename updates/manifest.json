@@ -16,6 +16,14 @@
         "notes": "武將戰場身高依演義重新調整；武將立繪加入眨眼；設定頁加入 AI 內容說明與音效授權",
         "available": true
       }
+    },
+    "production": {
+      "android": {
+        "version": "1.0.4",
+        "build": 92,
+        "notes": "修正無盡模式在暫存後繼續遊玩時可能發生的閃退。",
+        "available": true
+      }
     }
   }
 }
