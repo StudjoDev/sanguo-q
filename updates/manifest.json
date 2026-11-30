@@ -24,6 +24,14 @@
         "notes": "修正無盡模式在暫存後繼續遊玩時可能發生的閃退。",
         "available": true
       }
+    },
+    "appstore": {
+      "ios": {
+        "version": "1.0.4",
+        "build": 98,
+        "notes": "修正無盡模式在暫存後繼續遊玩時可能發生的閃退。",
+        "available": true
+      }
     }
   }
 }
