@@ -19,9 +19,9 @@
     },
     "production": {
       "android": {
-        "version": "1.0.4",
-        "build": 92,
-        "notes": "修正無盡模式在暫存後繼續遊玩時可能發生的閃退。",
+        "version": "1.0.5",
+        "build": 94,
+        "notes": "改善選看獎勵廣告流程的診斷，以便追查復活和領獎問題。",
         "available": true
       }
     },
