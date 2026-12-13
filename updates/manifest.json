@@ -3,9 +3,9 @@
   "channels": {
     "internal": {
       "android": {
-        "version": "1.0.4",
-        "build": 91,
-        "notes": "1.0.4 修正無盡模式暫存可能造成的閃退。",
+        "version": "1.0.7",
+        "build": 96,
+        "notes": "新增永久免廣告購買與恢復入口，商品仍在測試準備中，尚未開賣。",
         "available": true
       }
     },
