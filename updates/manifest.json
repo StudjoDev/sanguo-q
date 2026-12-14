@@ -19,9 +19,9 @@
     },
     "production": {
       "android": {
-        "version": "1.0.6",
-        "build": 95,
-        "notes": "在適用地區，可從遊戲設定重開廣告隱私表單，變更或撤回同意。",
+        "version": "1.0.7",
+        "build": 97,
+        "notes": "新增永久免廣告選項，可在設定中購買或恢復。每日及每場上限不變。",
         "available": true
       }
     },
