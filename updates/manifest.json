@@ -19,9 +19,9 @@
     },
     "production": {
       "android": {
-        "version": "1.0.7",
-        "build": 97,
-        "notes": "新增永久免廣告選項，可在設定中購買或恢復。每日及每場上限不變。",
+        "version": "1.0.9",
+        "build": 98,
+        "notes": "改善新手出兵教學、首勝招募提示及永久免廣告選項說明。",
         "available": true
       }
     },
